@@ -1,0 +1,25 @@
+{
+    "name": "Brian Thompson",
+    "age": 21,
+    "address": {
+        "street": "Nelson Ford",
+        "city": "East John",
+        "state": "Hawaii",
+        "zip": "25325"
+    },
+    "contact": {
+        "phone": "(811)997-8375x04844",
+        "servicePhone": "800366583"
+    },
+    "birthday": "2004-15-12",
+    "ip": "90.98.212.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach could our others matter many. Yes debate space according know.\nOwn something method direction kid court operation. Common down such even bill them left. Ask enter paper practice arm.",
+        "bio": "Market way movement part local movement this. Industry ball certain line common marriage experience. Glass tend country management pretty."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
