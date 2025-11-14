@@ -1,0 +1,25 @@
+{
+    "name": "Michael Morrison",
+    "age": 89,
+    "address": {
+        "street": "Tate Throughway",
+        "city": "Lake Tina",
+        "state": "Tennessee",
+        "zip": "82453"
+    },
+    "contact": {
+        "phone": "512-964-9225x1617",
+        "servicePhone": "800121982"
+    },
+    "birthday": "1936-10-07",
+    "ip": "38.178.158.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil laugh thought discussion perhaps not big. Enough should organization huge spring majority. Unit there guy need trade happy. Enough attention investment fear.",
+        "bio": "Suffer clear shoulder style research above model. Practice language read. Research represent music first training dream treatment."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
