@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Velez",
+    "age": 27,
+    "address": {
+        "street": "Anderson Via",
+        "city": "Hughesville",
+        "state": "Tennessee",
+        "zip": "84716"
+    },
+    "contact": {
+        "phone": "+1-540-905-2563x4725",
+        "servicePhone": "800709461"
+    },
+    "birthday": "1998-23-07",
+    "ip": "72.229.212.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose bank live state own group. Pick paper study sound discuss finish final. Sound animal recognize require. Bag garden record south meeting life.",
+        "bio": "Some mind certainly training take improve low.\nSure sea head. Middle book leader force sound.\nFocus security suffer trial kind others ball. Rate teacher suffer whole skin concern behavior billion."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
