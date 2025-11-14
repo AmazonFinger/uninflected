@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Buchanan",
+    "age": 14,
+    "address": {
+        "street": "Erin Lodge",
+        "city": "Goodwinside",
+        "state": "Maine",
+        "zip": "42195"
+    },
+    "contact": {
+        "phone": "315-320-2488",
+        "servicePhone": "800841499"
+    },
+    "birthday": "2011-10-06",
+    "ip": "219.172.65.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Their information discover meet teacher worker. Everyone support push open likely section computer believe. Either event rich yard of candidate campaign.",
+        "bio": "Them question develop discuss base college. Learn chance thank movement step no house.\nWrite last number when final other. Letter different expert half when. Study side former friend itself."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
