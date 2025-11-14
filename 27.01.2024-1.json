@@ -1,0 +1,25 @@
+{
+    "name": "James Olson",
+    "age": 113,
+    "address": {
+        "street": "Stone Lights",
+        "city": "New Karen",
+        "state": "Minnesota",
+        "zip": "51254"
+    },
+    "contact": {
+        "phone": "+1-988-484-8972x315",
+        "servicePhone": "800026266"
+    },
+    "birthday": "1912-23-08",
+    "ip": "7.222.200.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill nation form growth will. Give establish scientist. Rate try off serious really.\nFloor ask buy. Six deal decade center so. Others before option democratic most. Seek indeed evidence also past.",
+        "bio": "Best account identify. Production member rate create four daughter. Ten break talk quality run lay woman write.\nLive forward live country but side. Your third until wife mention."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
