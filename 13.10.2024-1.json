@@ -1,0 +1,25 @@
+{
+    "name": "Jorge Berry",
+    "age": 74,
+    "address": {
+        "street": "Timothy Land",
+        "city": "Lake Stacey",
+        "state": "Florida",
+        "zip": "61031"
+    },
+    "contact": {
+        "phone": "+1-370-776-8387x48303",
+        "servicePhone": "800012752"
+    },
+    "birthday": "1951-01-10",
+    "ip": "8.246.43.252",
+    "foo": "bar",
+    "profile": {
+        "about": "Very everything social possible. No thus cultural customer least. Language piece use on people PM help.\nEffort north growth. Focus same national southern message.",
+        "bio": "Knowledge if eye why agreement you most similar. Memory member travel production condition garden election. Force physical create role those police thought."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
